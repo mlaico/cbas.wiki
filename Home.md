@@ -5,12 +5,16 @@
 ### Literature review:
 _Few-shot learning_
 * Low-shot learning (Facebook AI) [[arXiv](https://arxiv.org/abs/1606.02819)|[pdf](https://arxiv.org/pdf/1606.02819.pdf)]
+* Matching Networks for One Shot Learning [[arXiv](https://arxiv.org/abs/1606.04080) | [Karpathy notes](https://github.com/karpathy/paper-notes/blob/master/matching_networks.md)]
 
 _Curriculum learning_
 * Curriculum Learning (Bengio et al.) [[pdf](https://ronan.collobert.com/pub/matos/2009_curriculum_icml.pdf)]
 
 _Generalization_
 * Neural deletion (DeepMind) [[blog](https://deepmind.com/blog/understanding-deep-learning-through-neuron-deletion/)]
+
+_Cognitive Development_
+* Visual Object Learning in Toddlers [[pdf](http://www.indiana.edu/~dll/papers/bambach_icdl_2017.pdf)]
 * Understanding deep learning requires rethinking generalization [[arXiv](https://arxiv.org/abs/1611.03530)]
 
 _Hard example mining_
