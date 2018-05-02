@@ -11,11 +11,12 @@ _Curriculum learning_
 * Curriculum Learning (Bengio et al.) [[pdf](https://ronan.collobert.com/pub/matos/2009_curriculum_icml.pdf)]
 
 _Generalization_
+* Understanding deep learning requires rethinking generalization [[arXiv](https://arxiv.org/abs/1611.03530)]
 * Neural deletion (DeepMind) [[blog](https://deepmind.com/blog/understanding-deep-learning-through-neuron-deletion/)]
 
 _Cognitive Development_
 * Visual Object Learning in Toddlers [[pdf](http://www.indiana.edu/~dll/papers/bambach_icdl_2017.pdf)]
-* Understanding deep learning requires rethinking generalization [[arXiv](https://arxiv.org/abs/1611.03530)]
+
 
 _Hard example mining_
 * Training Region-based Object Detectors with Online Hard Example Mining [[arXiv](https://arxiv.org/abs/1604.03540)]
