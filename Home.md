@@ -14,4 +14,4 @@ _Generalization_
 * Understanding deep learning requires rethinking generalization [[arXiv](https://arxiv.org/abs/1611.03530)]
 
 _Hard example mining_
-* Training Region-based Object Detectors with Online Hard Example Mining [arXiv](https://arxiv.org/abs/1604.03540)
+* Training Region-based Object Detectors with Online Hard Example Mining [[arXiv](https://arxiv.org/abs/1604.03540)]
