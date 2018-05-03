@@ -15,9 +15,14 @@
         * No curriculum
         
 3. **Creating a dataset**
-    * Why COCO? (Full segmentations)
+    * Why COCO? (Full segmentations for computing size ratios)
+        *Ability to scale toy experiments to 'real-world' size
     * Why 32 x 32 ? (CIFAR-10)
-    * Choosing appropriate size-bins
+        * Comparability to CIFAR
+        * Baselines (LeNet, AlexNet, ResNet)
+            * CBAS is a harder task (~25% acc comparaed to ~75% on CIFAR)
+            * More classes (cite "What makes imagenet good for..."), less iconic images
+    * Choosing appropriate size-bins (maximize total examples while enforcing an even distribution means adapting sizebin intervals
 4. **The effects on convergence time**
 5. **The effects on generalization**
 6. **The effects on low-shot generalization**
