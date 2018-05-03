@@ -1,6 +1,6 @@
 1. **Intro**
     * Inspired by recent studies in cognitive development, we design a curriculum for visual object classification
-         * Main hypothesis: **by starting with big objects first, the model will be forced to rely on learning on-object features (as opposed to contextual features), which might be better for generalizing to novel categories with only a few examples.**  _Explain why on-object features are better (e.g. okapi example)_
+         * Main hypothesis: **by starting with big objects first i.e. images where the object takes up the majority of the pixels, the model will be forced to rely on learning object-based features (as opposed to context-based features).  We posit that object-based features are better for generalizing to novel categories with only a few examples because object appearance varies less than all likely background appearances.** 
              * _Because of this, we might expect to see a decrease in test error on the full dataset, yet an increase when it comes to test error on novel categories with low training data_
     * We create a new dataset to better study the effects (if any) of our curriculum on convergence and generalization
     * Along the way we also study the general effects of curriculum learning by carefully crafting our experiments (e.g. choosing appropriate baselines, loss functions, etc.) according to principles learned in CS189
