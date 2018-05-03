@@ -23,8 +23,9 @@
             * CBAS is a harder task (~25% acc comparaed to ~75% on CIFAR)
             * More classes (cite "What makes imagenet good for..."), less iconic images
     * Choosing appropriate size-bins (maximize total examples while enforcing an even distribution means adapting sizebin intervals
-4. **The effects on convergence time**
-5. **The effects on generalization**
-6. **The effects on low-shot generalization**
+4. **The effects on convergence and generalization**
+* Bengio et al. showed that curriculum learning can speed convergence and improve generalization.  Here we study the effect of curriculum learning on the CBAS-34 task.
+5. **The effects on low-shot generalization**
+* To the best of our knowledge, the effects of CL on few-shot learning has not been well-studied.  Here we test our hypothesis that a big-to-small curriculum may improve visual few-shot learning
     * Why the 'low-shot' setup (as in FAIR paper)? (Ans: Captures a common real-world scenario)
     * Why kNN
