@@ -16,6 +16,8 @@
 
 🌄 _**IMAGES:**  Show COCO image(s) w/ segmentations_
 
+<img src="https://github.com/mlaico/cbas/blob/master/paper/graphics/coco1.png" width=400>
+
 * Why 32 x 32 ? (CIFAR-10)
     * Comparability to CIFAR
     * Baselines (LeNet, AlexNet, ResNet)
@@ -54,6 +56,8 @@
 |  ResNet     |   -    |    -   |    -   |    -   |    -   |
        
 🌄 _**IMAGES:** Show CBAS images in sequential grouping according to size-ratio_
+
+<img src=https://github.com/mlaico/cbas/blob/master/paper/graphics/cbasSizeBins.png width=800>
 
 🌄 _**IMAGES:** Show CBAS images in sequential grouping according to hard-mining difficulty_
 
