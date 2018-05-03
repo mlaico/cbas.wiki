@@ -12,6 +12,7 @@
 
 # 3. **Creating a dataset/benchmark**
 * Why COCO? (Full segmentations for computing size ratios)
+    * Accurate measures of object size relative to image
     * Ability to scale toy experiments to 'real-world' size
 
 🌄 _**IMAGES:**  Show COCO image(s) w/ segmentations_
@@ -19,10 +20,12 @@
 <img src="https://github.com/mlaico/cbas/blob/master/paper/graphics/coco1.png" width=400>
 
 * Why 32 x 32 ? (CIFAR-10)
+    * Rapid experimentation
     * Comparability to CIFAR
-    * Baselines (LeNet, AlexNet, ResNet)
-        * CBAS is a harder task (~25% acc comparaed to ~75% on CIFAR) **[TABLE 1]**
-        * More classes (cite "What makes imagenet good for..."), less iconic images
+
+* Baselines (LeNet, AlexNet, ResNet)
+    * CBAS is a harder task (~25% acc comparaed to ~75% on CIFAR) **[TABLE 1]**
+    * More classes (cite "What makes imagenet good for..."), less iconic images
 
 🌄 _**IMAGES:**   Show/contrast CBAS images w/ CIFAR_
 
