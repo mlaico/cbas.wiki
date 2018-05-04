@@ -9,6 +9,7 @@
 
 _Convolutional architectures_
 * Stanford CNN course [[slides](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture9.pdf)]
+* Dilated convolutions [[arXiv](https://arxiv.org/abs/1511.07122)]
 
 _Few-shot learning_
 * Low-shot learning (Facebook AI) [[arXiv](https://arxiv.org/abs/1606.02819)|[pdf](https://arxiv.org/pdf/1606.02819.pdf)]
