@@ -40,7 +40,7 @@
 |  AlexNet             |     2.47   |   30.31  |  63.77  | 77.22  | 98.47  |
 
 
-# 4. **A curriculum based on object size**
+# 4. **Curriculum based approaches**
 * Big-to-small curriculum (inspired by cogdev work)
 * object pixels vs context pixels
 * Baselines:
