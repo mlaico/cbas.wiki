@@ -35,9 +35,9 @@
 
 | Model                | Params (M) | CBAS-34 Top-1 |CBAS-34 Top-5| CIFAR-10 Top-1 | CIFAR-10 Top-5|
 |  :-------------------| :--------: |:-------: |:-----: | :------: |:------: |
-|  LeNet               |     0.06   |  22.04 |   -      |   -   |         |
-|  Dilated 3 layer     |     0.07   |  36.16 | 70.48 | 82.92 | 99.18 |
-|  AlexNet             |     2.47   |  25.66 |   77.22  |  -   |   -   |
+|  LeNet               |     0.06   |   26.14  |  59.54  | 69.60  | 97.49  |
+|  Dilated 3 layer     |     0.07   |   36.16  |  70.48  | 82.92  | 99.18  |
+|  AlexNet             |     2.47   |   30.31  |  63.77  | 77.22  | 98.47  |
 
 
 # 4. **A curriculum based on object size**
@@ -89,8 +89,8 @@
 
 | Curriculum   |	Model    | Convergence time | Top-1 accuracy  | n=1  | 2  | 5  | 10  | 20 |
 | :------------|  :-----------|:---------------: | :--------------: |:---: |:--:| :-:| :--: |:--:|
-| None         |  3conv     |      30 epochs     |       36.16      |  -   | -  | -  |  -   | -  |
-| None         |  AlexNet   |   8 epochs       |       25.66      |  -   | -  | -  |  -   | -  |
+| None         |  3conv     |      20 epochs     |       36.16      |  -   | -  | -  |  -   | -  |
+| None         |  AlexNet   |   105 epochs       |       30.31      |  -   | -  | -  |  -   | -  |
 | Random       |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Random       |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Random       |  ResNet      |         -        |         -        |  -   | -  | -  |  -   | -  |
