@@ -33,11 +33,12 @@
 
 :bar_chart:  _**TABLE:** CBAS is a harder task_
 
-| Model       | Params (M) | CBAS-34| CIFAR-10 |
-|  :----------| :--------: |:-----: | :------: |
-|  LeNet      |     0.06   |  22.04 |   -      |
-|  AlexNet    |     2.47   |  25.66 |    77.22 |
-|  ResNet     |     1.70   |   ???  |   93.89  |
+| Model                | Params (M) | CBAS-34| CIFAR-10 |
+|  :-------------------| :--------: |:-----: | :------: |
+|  LeNet               |     0.06   |  22.04 |   -      |
+|  Dilated 3 layer     |     0.07   |  25.33 |    |
+|  AlexNet             |     2.47   |  25.66 |    77.22 |
+
 
 # 4. **A curriculum based on object size**
 * Big-to-small curriculum (inspired by cogdev work)
