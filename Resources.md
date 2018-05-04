@@ -6,6 +6,10 @@
 * Spatial Transformer Network tutorial [[link](http://pytorch.org/tutorials/intermediate/spatial_transformer_tutorial.html)]
 
 ### Literature review:
+
+_Convolutional architectures_
+* Stanford CNN course [[slides](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture9.pdf)]
+
 _Few-shot learning_
 * Low-shot learning (Facebook AI) [[arXiv](https://arxiv.org/abs/1606.02819)|[pdf](https://arxiv.org/pdf/1606.02819.pdf)]
 * Matching Networks for One Shot Learning [[arXiv](https://arxiv.org/abs/1606.04080) | [Karpathy notes](https://github.com/karpathy/paper-notes/blob/master/matching_networks.md)]
