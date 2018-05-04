@@ -42,6 +42,7 @@
 
 # 4. **Curriculum based approaches**
 * Big-to-small curriculum (inspired by cogdev work)
+With this approach
 * object pixels vs context pixels
 * Baselines:
     * Model-chosen
