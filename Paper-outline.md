@@ -33,11 +33,11 @@
 
 :bar_chart:  _**TABLE:** CBAS is a harder task_
 
-| Model                | Params (M) | CBAS-34| CIFAR-10 |
-|  :-------------------| :--------: |:-----: | :------: |
-|  LeNet               |     0.06   |  22.04 |   -      |
-|  Dilated 3 layer     |     0.07   |  25.33 |    |
-|  AlexNet             |     2.47   |  25.66 |    77.22 |
+| Model                | Params (M) | CBAS-34 Top-1 |CBAS-34 Top-5| CIFAR-10 Top-1 | CIFAR-10 Top-5|
+|  :-------------------| :--------: |:-------: |:-----: | :------: |:------: |
+|  LeNet               |     0.06   |  22.04 |   -      |   -   |         |
+|  Dilated 3 layer     |     0.07   |  36.16 | 70.48 | 82.92 | 99.18 |
+|  AlexNet             |     2.47   |  25.66 |   77.22  |  -   |   -   |
 
 
 # 4. **A curriculum based on object size**
@@ -53,11 +53,11 @@
 
 :bar_chart: _**TABLE:** Size-bin difficulty_
 
-| Model       |  Bin1  |  Bin2  |  Bin3  |  Bin4  |  Bin5  |
+| Model       |  XXS  |  XS  |  S  |  M  |  L  |
 |  :----------| :----: | :----: | :----: | :----: | :----: |
 |  LeNet      |  20.31 |  23.35 |  23.90 |  25.83 | 20.13  |
-|  AlexNet    |   -    |    -   |    -   |    -   |    -   |
-|  ResNet     |   -    |    -   |    -   |    -   |    -   |
+|  3layerConv |   -    |    -   |    -   |    -   |    -   |
+
        
 🌄 _**IMAGES:** Show CBAS images in sequential grouping according to size-ratio_
 
@@ -85,28 +85,20 @@
 
 :chart_with_downwards_trend: _**FIGURE:** Representation learning comparison plot similar to fig 4 in the [Low-shot paper](https://github.com/mlaico/cbas/wiki/Low-shot-learning-paper)_
 
-
-
-
 :bar_chart: _**TABLE:** The Big Table_
 
-| Curriculum   |	Model        | Convergence time | 	Top-1 accuracy  | LS classifier  | n=1  | 2  | 5  | 	10  | 20 |
-| :------------|  :-----------|:---------------: | :--------------: | :------------: |:---: |:--:| :-:| :--: |:--:|
-| None         |  LeNet       |   4 epochs       |       22.04      | kNN            |  -   | -  | -  |  -   | -  |
-| None         |  AlexNet     |   8 epochs       |       25.66      | kNN            |  -   | -  | -  |  -   | -  |
-| None         |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Random       |  LeNet       |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Random       |  AlexNet     |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Random       |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Hard-example |  LeNet       |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Hard-example |  AlexNet     |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Hard-example |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Start big    |  LeNet       |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Start big    |  AlexNet     |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Start big    |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Start small  |  LeNet       |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  | 
-| Start small  |  AlexNet     |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Start small  |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Middle-out   |  LeNet       |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  | 
-| Middle-out   |  AlexNet     |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
-| Middle-out   |  ResNet      |         -        |         -        | kNN            |  -   | -  | -  |  -   | -  |
+| Curriculum   |	Model    | Convergence time | Top-1 accuracy  | n=1  | 2  | 5  | 10  | 20 |
+| :------------|  :-----------|:---------------: | :--------------: |:---: |:--:| :-:| :--: |:--:|
+| None         |  3conv     |      30 epochs     |       36.16      |  -   | -  | -  |  -   | -  |
+| None         |  AlexNet   |   8 epochs       |       25.66      |  -   | -  | -  |  -   | -  |
+| Random       |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Random       |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Random       |  ResNet      |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Hard-example |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Hard-example |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Start big    |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Start big    |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Start small  |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  | 
+| Start small  |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Middle-out   |  LeNet       |         -        |         -        |  -   | -  | -  |  -   | -  | 
+| Middle-out   |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
