@@ -14,6 +14,7 @@ _Convolutional architectures_
 _Few-shot learning_
 * Low-shot learning (Facebook AI) [[arXiv](https://arxiv.org/abs/1606.02819)|[pdf](https://arxiv.org/pdf/1606.02819.pdf)]
 * Matching Networks for One Shot Learning [[arXiv](https://arxiv.org/abs/1606.04080) | [Karpathy notes](https://github.com/karpathy/paper-notes/blob/master/matching_networks.md)]
+* Conv arithmetic [[github](https://github.com/vdumoulin/conv_arithmetic)]
 
 _Curriculum learning_
 * Curriculum Learning (Bengio et al.) [[pdf](https://ronan.collobert.com/pub/matos/2009_curriculum_icml.pdf)]
