@@ -41,8 +41,9 @@
 
 
 # 4. **Curriculum based approaches**
+* Curriculum learning can be generalized as an attempt to provide structure to the challenge of classifying data in a training set such that the order in which samples appear during training follows some logical sequence from easy to difficult. The most critical design choice for implementing this training strategy is how this difficulty metric is determined and can either be highly specific to the data that you are working with or can be defined to apply to a broad array of classification problems. We approached this learning strategy from both angles, defining a curriculum based upon the ratio of an objects size relative to the contextual field surrounding it (specific to image classification) and by defining difficulty in real time based upon the individual loss contributions of each image from the previous epoch (which can be broadly applied to different classification problems). Both methods are detailed below.
 * Big-to-small curriculum (inspired by cogdev work)
-With this approach
+    
 * object pixels vs context pixels
 * Baselines:
     * Model-chosen
