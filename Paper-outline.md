@@ -101,7 +101,7 @@ One of the most critical design choices for implementing this training strategy 
 | Random       |  ResNet      |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Hard-example |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Hard-example |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
-| Start big    |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  |
+| Start big    |  3conv       |      229,500     |         -        |  -   | -  | -  |  -   | -  |
 | Start big    |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Start small  |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  | 
 | Start small  |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
