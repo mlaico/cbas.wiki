@@ -104,5 +104,5 @@ One of the most critical design choices for implementing this training strategy 
 | Start big    |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Start small  |  3conv       |       229,500    |       24.50       |  -   | -  | -  |  -   | -  | 
 | Start small  |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
-| Middle-out   |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  | 
+| Middle-out   |  3conv      |      229,500     |       27.73     |  -   | -  | -  |  -   | -  | 
 | Middle-out   |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
