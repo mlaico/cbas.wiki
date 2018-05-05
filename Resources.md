@@ -1,4 +1,5 @@
 ### Repos
+* Low-shot classification [[github](https://github.com/facebookresearch/low-shot-shrink-hallucinate)]
 * PyTorch classification [[github](https://github.com/bearpaw/pytorch-classification)]
 
 ### Pytorch tutorials:
