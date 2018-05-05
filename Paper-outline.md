@@ -92,10 +92,10 @@ One of the most critical design choices for implementing this training strategy 
 
 :bar_chart: _**TABLE:** The Big Table_
 
-| Curriculum   |	Model    | Convergence time | Top-1 accuracy  | n=1  | 2  | 5  | 10  | 20 |
+| Curriculum   |	Model    | Iterations | Top-1 accuracy  | n=1  | 2  | 5  | 10  | 20 |
 | :------------|  :-----------|:---------------: | :--------------: |:---: |:--:| :-:| :--: |:--:|
-| None         |  3conv     |      20 epochs     |       36.16      |  -   | -  | -  |  -   | -  |
-| None         |  AlexNet   |   105 epochs       |       30.31      |  -   | -  | -  |  -   | -  |
+| None         |  3conv     |      255,000     |       36.16      |  -   | -  | -  |  -   | -  |
+| None         |  AlexNet   |   1,338,750      |       30.31      |  -   | -  | -  |  -   | -  |
 | Random       |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Random       |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Random       |  ResNet      |         -        |         -        |  -   | -  | -  |  -   | -  |
