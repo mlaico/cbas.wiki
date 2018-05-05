@@ -98,12 +98,11 @@ One of the most critical design choices for implementing this training strategy 
 | None         |  AlexNet   |   1,338,750      |       30.31      |  -   | -  | -  |  -   | -  |
 | Random       |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Random       |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
-| Random       |  ResNet      |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Hard-example |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Hard-example |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
-| Start big    |  3conv       |      229,500     |         -        |  -   | -  | -  |  -   | -  |
+| Start big    |  3conv       |      229,500     |       25.59       |  -   | -  | -  |  -   | -  |
 | Start big    |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
 | Start small  |  3conv       |         -        |         -        |  -   | -  | -  |  -   | -  | 
 | Start small  |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
-| Middle-out   |  LeNet       |         -        |         -        |  -   | -  | -  |  -   | -  | 
+| Middle-out   |  3conv      |         -        |         -        |  -   | -  | -  |  -   | -  | 
 | Middle-out   |  AlexNet     |         -        |         -        |  -   | -  | -  |  -   | -  |
